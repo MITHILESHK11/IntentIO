@@ -1,0 +1,142 @@
+{
+  "notifications": [
+    {
+      "id": "n_sweep_1779023228280_3",
+      "userId": "manager_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:07:08.280Z",
+      "unread": true,
+      "message": "⚠️ Teams: Elena Rostova under your direct hierarchy has not submitted goals. Grace period ended."
+    },
+    {
+      "id": "n_sweep_1779023228280_2",
+      "userId": "employee_3",
+      "channel": "email",
+      "timestamp": "2026-05-17T13:07:08.280Z",
+      "unread": true,
+      "message": "⚠️ Escalation warning (Level 3): Goal sheet remains in draft status. Escalated to HR director Alice Vance."
+    },
+    {
+      "id": "n_sweep_1779023228279_1",
+      "userId": "employee_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:07:08.280Z",
+      "unread": true,
+      "message": "⚠️ Compliance Alert (Escalation Level 2): Your Q1 target approval is pending review. Contact John Connor immediately."
+    },
+    {
+      "id": "n_sweep_1779022845859_3",
+      "userId": "manager_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:00:45.859Z",
+      "unread": true,
+      "message": "⚠️ Teams: Elena Rostova under your direct hierarchy has not submitted goals. Grace period ended."
+    },
+    {
+      "id": "n_sweep_1779022845859_2",
+      "userId": "employee_3",
+      "channel": "email",
+      "timestamp": "2026-05-17T13:00:45.859Z",
+      "unread": true,
+      "message": "⚠️ Escalation warning (Level 3): Goal sheet remains in draft status. Escalated to HR director Alice Vance."
+    },
+    {
+      "id": "n_sweep_1779022845859_1",
+      "userId": "employee_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:00:45.859Z",
+      "unread": true,
+      "message": "⚠️ Compliance Alert (Escalation Level 2): Your Q1 target approval is pending review. Contact John Connor immediately."
+    },
+    {
+      "id": "n_sweep_1779022811667_3",
+      "userId": "manager_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:00:11.667Z",
+      "unread": true,
+      "message": "⚠️ Teams: Elena Rostova under your direct hierarchy has not submitted goals. Grace period ended."
+    },
+    {
+      "id": "n_sweep_1779022811667_2",
+      "userId": "employee_3",
+      "channel": "email",
+      "timestamp": "2026-05-17T13:00:11.667Z",
+      "unread": true,
+      "message": "⚠️ Escalation warning (Level 3): Goal sheet remains in draft status. Escalated to HR director Alice Vance."
+    },
+    {
+      "id": "n_sweep_1779022811666_1",
+      "userId": "employee_2",
+      "channel": "teams",
+      "timestamp": "2026-05-17T13:00:11.666Z",
+      "unread": true,
+      "message": "⚠️ Compliance Alert (Escalation Level 2): Your Q1 target approval is pending review. Contact John Connor immediately."
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "audit_1779023228282",
+      "timestamp": "2026-05-17T13:07:08.282Z",
+      "user": "Alice Vance",
+      "action": "Compliance Sweeper Triggered",
+      "details": "System-wide grace period checks complete. 3 notifications dispatched, Escalation level 3 warnings raised."
+    },
+    {
+      "id": "audit_1779023121524",
+      "timestamp": "2026-05-17T13:05:21.524Z",
+      "user": "Alice Vance",
+      "action": "Goal Updated",
+      "details": "Saved goal \"Increase Sales\" under Customer Growth with 45% weightage."
+    },
+    {
+      "id": "audit_1779022845867",
+      "timestamp": "2026-05-17T13:00:45.867Z",
+      "user": "Alice Vance",
+      "action": "Compliance Sweeper Triggered",
+      "details": "System-wide grace period checks complete. 3 notifications dispatched, Escalation level 3 warnings raised."
+    },
+    {
+      "id": "audit_1779022811675",
+      "timestamp": "2026-05-17T13:00:11.675Z",
+      "user": "Alice Vance",
+      "action": "Compliance Sweeper Triggered",
+      "details": "System-wide grace period checks complete. 3 notifications dispatched, Escalation level 3 warnings raised."
+    }
+  ],
+  "users": [],
+  "goals": [
+    {
+      "id": "g_local_1779023121519",
+      "thrustArea": "Customer Growth",
+      "title": "Increase Sales",
+      "description": "weqwrfgrhetjry",
+      "uom": "% (Higher is better)",
+      "target": "40",
+      "weightage": 45,
+      "status": "Draft",
+      "achievements": {
+        "Q1 Check-in": {
+          "actual": "",
+          "date": "",
+          "status": "Not Started"
+        },
+        "Q2 Check-in": {
+          "actual": "",
+          "date": "",
+          "status": "Not Started"
+        },
+        "Q3 Check-in": {
+          "actual": "",
+          "date": "",
+          "status": "Not Started"
+        },
+        "Q4 Check-in": {
+          "actual": "",
+          "date": "",
+          "status": "Not Started"
+        }
+      },
+      "userId": "admin_1"
+    }
+  ]
+}
